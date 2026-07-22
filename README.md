@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋, I'm Sruthi Lenin<br><br>🎓 Final Year Computer Science Engineering Student<br>💻 Full Stack Developer<br>🤖 Learning AI Technologies<br>🌱 Passionate about building modern web and mobile applications<br>
+Hi 👋, I'm Sruthi L<br><br>🎓 Final Year Computer Science Engineering Student<br>💻 Full Stack Developer<br>🤖 Learning AI Technologies<br>🌱 Passionate about building modern web and mobile applications<br>
 
 
 ## 🌐 Socials:
